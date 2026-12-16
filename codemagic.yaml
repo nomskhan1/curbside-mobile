@@ -13,7 +13,9 @@ workflows:
         XCODE_WORKSPACE: "ios/App/App.xcworkspace"
         XCODE_SCHEME: "App"
       node: 20.11.0
-      xcode: latest
+      # Xcode 26: apps built with Xcode 27 must use the iOS "scene" startup or they
+      # won't open on iOS 27. Stay on 26.4 until the app is moved to scenes.
+      xcode: "26.4"
       cocoapods: default
     triggering:
       events:

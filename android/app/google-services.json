@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502231287547",
+    "project_id": "bring-my-car",
+    "storage_bucket": "bring-my-car.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502231287547:android:52a02df8c7f110c5b7925e",
+        "android_client_info": {
+          "package_name": "com.integralvalet.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNEyuQUKzDJSJDjsiaRlpgoHcY0Wj_isI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
