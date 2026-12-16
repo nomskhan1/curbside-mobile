@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brass color shown with car status notifications -->
+    <color name="bmc_notification">#C9A227</color>
+</resources>

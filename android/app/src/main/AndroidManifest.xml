@@ -27,9 +27,16 @@
             android:grantUriPermissions="true">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths" />
         </provider>
+
+        <!-- Car status notifications: small icon, color and channel -->
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_stat_car" />
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/bmc_notification" />
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="car_status" />
     </application>
 
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Android 13 and newer: lets the app ask "Allow notifications?" -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 </manifest>

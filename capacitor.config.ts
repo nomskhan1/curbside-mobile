@@ -17,6 +17,13 @@ const config: CapacitorConfig = {
   android: {
     allowMixedContent: false,
   },
+  plugins: {
+    // "Your car is ready" alerts. On iPhone, also show them while the app
+    // is open.
+    PushNotifications: {
+      presentationOptions: ["sound", "alert"],
+    },
+  },
 };
 
 export default config;
